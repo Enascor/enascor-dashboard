@@ -46,6 +46,8 @@ th.r{text-align:right}
 .note strong{color:var(--navy)}
 .scroll{overflow-x:auto}
 #ledger td:first-child{white-space:nowrap}
+.tabs,.tab{touch-action:manipulation;-webkit-tap-highlight-color:rgba(0,128,128,.15)}
+.tab{position:relative;z-index:1}
 footer.site{max-width:1080px;margin:26px auto 0;padding:16px 24px 26px;text-align:center}
 footer.site .rule{height:2px;background:linear-gradient(90deg,var(--navy) 0 62%,var(--teal) 62% 88%,var(--gold) 88% 100%);border-radius:2px;margin-bottom:12px}
 footer.site p{margin:0;font-size:.78rem;color:var(--navy);letter-spacing:.2px}
@@ -93,14 +95,14 @@ footer.site p span{color:var(--gold);padding:0 3px}
 </div>
 
 <div class="tabs">
-<button class="tab active" onclick="show('income')">Income</button>
-<button class="tab" onclick="show('bs')">Balance Sheet</button>
-<button class="tab" onclick="show('tax')">Tax</button>
-<button class="tab" onclick="show('home')">Home Office</button>
-<button class="tab" onclick="show('assets')">Assets</button>
-<button class="tab" onclick="show('ar')">AR Aging</button>
-<button class="tab" onclick="show('budget')">Budget</button>
-<button class="tab" onclick="show('ledger')">Ledger</button>
+<button type="button" class="tab active" data-tab="income" onclick="show('income', this)">Income</button>
+<button type="button" class="tab" data-tab="bs" onclick="show('bs', this)">Balance Sheet</button>
+<button type="button" class="tab" data-tab="tax" onclick="show('tax', this)">Tax</button>
+<button type="button" class="tab" data-tab="home" onclick="show('home', this)">Home Office</button>
+<button type="button" class="tab" data-tab="assets" onclick="show('assets', this)">Assets</button>
+<button type="button" class="tab" data-tab="ar" onclick="show('ar', this)">AR Aging</button>
+<button type="button" class="tab" data-tab="budget" onclick="show('budget', this)">Budget</button>
+<button type="button" class="tab" data-tab="ledger" onclick="show('ledger', this)">Ledger</button>
 </div>
 
 <div id="income" class="panel active">
@@ -236,12 +238,23 @@ footer.site p span{color:var(--gold);padding:0 3px}
 </main>
 <footer class="site"><div class="rule"></div><p>Kerry Brookes, MAcc, BA <span>&middot;</span> Enascor Enterprise Ltd. <span>&middot;</span> kerry@enascor.ca <span>&middot;</span> (587) 327-5785 <span>&middot;</span> enascor.ca <span>&middot;</span> Alberta Corp. #2028029755</p></footer>
 <script>
-function show(id) {
-  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  event.target.classList.add('active');
+function show(id, btn) {
+  var panel = document.getElementById(id);
+  if (!panel) return;
+  var tabs = document.querySelectorAll('.tab');
+  for (var i = 0; i < tabs.length; i++) tabs[i].classList.remove('active');
+  var panels = document.querySelectorAll('.panel');
+  for (var j = 0; j < panels.length; j++) panels[j].classList.remove('active');
+  panel.classList.add('active');
+  var b = btn || document.querySelector('.tab[data-tab="' + id + '"]');
+  if (b) b.classList.add('active');
 }
+document.addEventListener('DOMContentLoaded', function () {
+  var tabs = document.querySelectorAll('.tab[data-tab]');
+  for (var i = 0; i < tabs.length; i++) {
+    tabs[i].addEventListener('click', function () { show(this.getAttribute('data-tab'), this); });
+  }
+});
 </script>
 </body>
 </html>
