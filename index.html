@@ -45,6 +45,8 @@ th.r{text-align:right}
 .note{font-size:.78rem;color:var(--muted);margin:12px 0 0;line-height:1.55}
 .note strong{color:var(--navy)}
 .scroll{overflow-x:auto}
+h3.nh{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;font-size:1.15rem;margin:18px 0 4px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+#notes .note{margin-top:6px}
 #ledger td:first-child{white-space:nowrap}
 .tabs,.tab{touch-action:manipulation;-webkit-tap-highlight-color:rgba(0,128,128,.15)}
 .tab{position:relative;z-index:1}
@@ -97,6 +99,8 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <div class="tabs">
 <button type="button" class="tab active" data-tab="income" onclick="show('income', this)">Income</button>
 <button type="button" class="tab" data-tab="bs" onclick="show('bs', this)">Balance Sheet</button>
+<button type="button" class="tab" data-tab="cf" onclick="show('cf', this)">Cash Flow</button>
+<button type="button" class="tab" data-tab="notes" onclick="show('notes', this)">Notes</button>
 <button type="button" class="tab" data-tab="tax" onclick="show('tax', this)">Tax</button>
 <button type="button" class="tab" data-tab="home" onclick="show('home', this)">Home Office</button>
 <button type="button" class="tab" data-tab="assets" onclick="show('assets', this)">Assets</button>
@@ -150,6 +154,98 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <tr class="hi"><td>Total Liabilities & Equity</td><td class="r">11,708.94</td></tr>
 </table>
 <p class="note"><strong>Due from shareholder:</strong> $9,000.00 advanced 26 Oct 2026, less the $6,366.11 charge-back invoice of 19 Dec 2026 applied against the advance = $2,633.89. The $1,500 Wealthsimple transfer was cancelled (bank complications) and is not recorded. <strong>Due to shareholder</strong> is the $709.74 home office interim, to be settled at the 31 Dec 2026 true-up. Fixed assets are shown net of depreciation: cost $3,267.28 (laptop $2,100.57 + printer and IKEA desk $1,166.71) less accumulated depreciation $694.33 = $2,572.95. The laptop bag ($36.95) and hub ($146.99) from the same Best Buy receipt are expensed and tracked on the Assets tab.</p>
+</div>
+
+<div id="cf" class="panel">
+<h2>Statement of Cash Flows (direct method, year to date)</h2>
+<table>
+<tr><td class="sec" colspan="2">Cash flows from operating activities</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash received from customers</td><td class="r">10,164.00</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash paid for operating expenses (bank fees)</td><td class="r">(44.10)</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Expenses and assets paid personally by shareholder (non-cash)</td><td class="r">0.00</td></tr>
+<tr class="hi"><td>Net cash from operating activities</td><td class="r">10,119.90</td></tr>
+<tr><td class="sec" colspan="2">Cash flows from investing activities</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Purchase of equipment (paid by shareholder, non-cash)</td><td class="r">0.00</td></tr>
+<tr class="hi"><td>Net cash from investing activities</td><td class="r">0.00</td></tr>
+<tr><td class="sec" colspan="2">Cash flows from financing activities</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Owner contributions</td><td class="r">100.00</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Advances to shareholder (net of cash repayments)</td><td class="r">(9,000.00)</td></tr>
+<tr class="hi"><td>Net cash from financing activities</td><td class="r">(8,900.00)</td></tr>
+<tr class="hi"><td>Net increase (decrease) in cash</td><td class="r">1,219.90</td></tr>
+<tr><td>Cash at beginning of period</td><td class="r">0.00</td></tr>
+<tr class="hi"><td>Cash at end of period</td><td class="r">1,219.90</td></tr>
+<tr><td>Cash per Balance Sheet</td><td class="r">1,219.90</td></tr>
+<tr class="hi"><td>Check (should be zero)</td><td class="r">0.00</td></tr>
+</table>
+<p class="note">Items paid personally by the shareholder and the 19 Dec 2026 charge-back (applied against the advance) do not move company cash. The 19 Dec 2026 charge-back is a non-cash settlement. Book depreciation ($694.33, 31 Dec 2026 adjusting entry) is non-cash and is not included in cash flows.</p>
+<p class="note"><strong>Reconciliation of non-cash items:</strong> The following do not involve National Bank cash movements: book depreciation of $694.33; year-end accrued accounts receivable of $5,282.20 (invoices EE-2026-0002 to 0006, dated 31 Dec 2026, not yet collected); the interim home office accrual of $709.74 owed to the shareholder; and the $6,366.11 shareholder charge-back applied on 19 Dec 2026 against the $9,000.00 advance ($100.00 + $8,900.00 on 26 Oct 2026). Cash received from customers is the $10,164.00 deposit for invoice 2026-0001. Ending cash of $1,219.90 reconciles to the National Bank balance on the Balance Sheet (account 00-733-24, statement ending 31 Oct 2026); check = $0.00. See Note 7 on the Notes tab.</p>
+</div>
+
+<div id="notes" class="panel">
+<h2>Notes to the Financial Statements</h2>
+<p class="note" style="margin-top:0">Enascor Enterprise Ltd. &middot; For the year ended 31 December 2026 (year to date, as at 19 December 2026) &middot; Amounts in Canadian dollars.</p>
+
+<h3 class="nh">Note 1 &mdash; Nature of Operations and Basis of Presentation</h3>
+<p class="note">Enascor Enterprise Ltd. is an Alberta corporation (Alberta Corp. #2028029755), incorporated 28 March 2026, providing bookkeeping and accounting services, including year-end financial compilations for clients, in Calgary, Alberta. The fiscal year-end is 31 December. Revenue and expenses are presented on the accrual basis: the five client invoices dated 31 December 2026 are included in revenue and accounts receivable although not yet collected. These are unaudited internal management financial statements prepared from the corporate workbook; they are not an audit or review engagement. Amounts are in Canadian dollars. Client invoices are issued with no GST (terms: Net 15 &middot; No GST).</p>
+
+<h3 class="nh">Note 2 &mdash; Summary of Significant Accounting Policies</h3>
+<p class="note"><strong>Revenue recognition.</strong> Professional fees and reimbursable client filing recoveries are recognized on the accrual basis when earned or billed: professional fees $15,094.00 and reimbursable cost recovery $506.20, total revenue $15,600.20. Reimbursable cost recovery includes the $88.05 AMA annual return added to each of the CMO, JVK, QuantumPlace and 2489004 Alberta Ltd. invoices ($352.20) plus the $154.00 QuantumPlace Developments Ltd. reimbursement (cheque #002415 dated 21 April 2026, paid to Kerry D A Brookes).</p>
+<p class="note"><strong>Capital assets and depreciation.</strong> Capital assets are recorded at cost, including GST. Book depreciation uses the declining-balance method with the half-year rule: Class 50 computer equipment at 55% &times; &frac12; = 27.5%, and Class 8 office furniture and equipment at 20% &times; &frac12; = 10%. Small accessories are expensed in the period incurred and tracked on the asset list: Herschel laptop sleeve $36.95, j5create USB-C dock $146.99, and the organizers and equipment from the 28 March 2026 bill of sale $398.31, totalling $582.25.</p>
+<p class="note"><strong>Income taxes.</strong> Income tax is estimated at the small business rate of 12.2%. For tax, Schedule 1 adds back book depreciation of $694.33 and deducts tax CCA of $2,217.24 instead (laptop Class 50 $2,100.57, using the enhanced first-year allowance; printer $50.00 and IKEA desk $66.67, Class 8). Taxable income is approximately $9,376.29 and estimated tax is $1,143.91. Estimate only, not tax advice.</p>
+
+<h3 class="nh">Note 3 &mdash; Accounts Receivable ($5,282.20)</h3>
+<div class="scroll">
+<table>
+<tr><th>Client</th><th>Invoice</th><th>Invoice date</th><th>Due date</th><th class="r">Amount</th></tr>
+<tr><td>Wareham Enterprises Ltd.</td><td>EE-2026-0002</td><td>31 Dec 2026</td><td>15 Jan 2027</td><td class="r">500.00</td></tr>
+<tr><td>CMO Enterprises Ltd.</td><td>EE-2026-0003</td><td>31 Dec 2026</td><td>15 Jan 2027</td><td class="r">588.05</td></tr>
+<tr><td>JVK Enterprises Ltd.</td><td>EE-2026-0004</td><td>31 Dec 2026</td><td>15 Jan 2027</td><td class="r">588.05</td></tr>
+<tr><td>QuantumPlace Developments Ltd.</td><td>EE-2026-0005</td><td>31 Dec 2026</td><td>15 Jan 2027</td><td class="r">3,168.05</td></tr>
+<tr><td>2489004 Alberta Ltd.</td><td>EE-2026-0006</td><td>31 Dec 2026</td><td>15 Jan 2027</td><td class="r">438.05</td></tr>
+<tr class="hi"><td colspan="4">Total accounts receivable</td><td class="r">5,282.20</td></tr>
+</table>
+</div>
+<p class="note">All five invoices are dated 31 December 2026, terms Net 15, due 15 January 2027, no GST. CMO, JVK, QuantumPlace and 2489004 Alberta Ltd. each include the $88.05 reimbursable AMA Alberta corporate annual return.</p>
+
+<h3 class="nh">Note 4 &mdash; Capital Assets ($3,267.28 cost; $694.33 accumulated depreciation; $2,572.95 net)</h3>
+<div class="scroll">
+<table>
+<tr><th>Asset</th><th>Class</th><th class="r">Cost</th><th class="r">Accumulated depreciation</th><th class="r">Net book value</th></tr>
+<tr><td>Computer equipment &ndash; Lenovo Yoga Slim 7x laptop</td><td>50</td><td class="r">2,100.57</td><td class="r">577.66</td><td class="r">1,522.91</td></tr>
+<tr><td>Office furniture and equipment &ndash; printer and IKEA desk</td><td>8</td><td class="r">1,166.71</td><td class="r">116.67</td><td class="r">1,050.04</td></tr>
+<tr class="hi"><td colspan="2">Total capital assets</td><td class="r">3,267.28</td><td class="r">694.33</td><td class="r">2,572.95</td></tr>
+</table>
+</div>
+<p class="note">The laptop was capitalized at $2,100.57 (laptop $1,999.99 + environmental handling fee $0.55 + GST). Office furniture and equipment is the printer $500.00 and the IKEA desk and accessories $666.71. A further $582.25 of expensed items is tracked on the Assets tab and is not included in capital assets.</p>
+
+<h3 class="nh">Note 5 &mdash; Due from / Due to Shareholder</h3>
+<div class="scroll">
+<table>
+<tr><td class="sec" colspan="2">Due from shareholder</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Short-term advances to shareholder, 26 Oct 2026 ($100.00 + $8,900.00)</td><td class="r">9,000.00</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Less: 19 Dec 2026 charge-back invoice applied against the advance</td><td class="r">(6,366.11)</td></tr>
+<tr class="hi"><td>Due from shareholder</td><td class="r">2,633.89</td></tr>
+<tr><td class="sec" colspan="2">Due to shareholder</td></tr>
+<tr class="hi"><td>Home office occupancy, interim, as at 19 Dec 2026</td><td class="r">709.74</td></tr>
+</table>
+</div>
+<p class="note"><strong>Due from shareholder ($2,633.89).</strong> The $9,000.00 short-term advance was paid to the shareholder on 26 October 2026 ($100.00 + $8,900.00). The 19 December 2026 charge-back invoice of $6,366.11 reimburses corporate costs paid personally by the shareholder, including capital assets, software and client filings, net of the $154.00 QuantumPlace cheque #002415 paid directly to Kerry, and was applied against the advance. The $1,500 Wealthsimple transfer was cancelled (bank complications) and is not recorded. Under the shareholder-loan rule in subsection 15(2) of the Income Tax Act, a loan to a shareholder is generally included in the shareholder&rsquo;s income unless it is repaid within one year after the end of the corporation&rsquo;s tax year in which the loan was made; for this loan that is by 31 December 2027.</p>
+<p class="note"><strong>Due to shareholder ($709.74).</strong> Interim home office occupancy accrual as at 19 December 2026, excluded from the 19 December 2026 charge-back. It is subject to the 31 December 2026 year-end true-up once the final December occupancy bills are posted.</p>
+
+<h3 class="nh">Note 6 &mdash; Share Capital ($100.00)</h3>
+<p class="note">100 common shares issued at $1.00 per share. The initial $100.00 deposit was made on 24 April 2026.</p>
+
+<h3 class="nh">Note 7 &mdash; Non-Cash Transactions and Year-End True-Ups</h3>
+<div class="scroll">
+<table>
+<tr><th>Non-cash item</th><th class="r">Amount</th></tr>
+<tr><td>Book depreciation (31 Dec 2026 adjusting entry)</td><td class="r">694.33</td></tr>
+<tr><td>Shareholder charge-back applied against the $9,000.00 advance (19 Dec 2026)</td><td class="r">6,366.11</td></tr>
+<tr><td>Accrued accounts receivable (invoices dated 31 Dec 2026)</td><td class="r">5,282.20</td></tr>
+<tr><td>Interim home office accrual owed to shareholder</td><td class="r">709.74</td></tr>
+</table>
+</div>
+<p class="note">These items do not involve National Bank cash movements and are excluded from the direct-method Statement of Cash Flows. Expenses and capital assets paid personally by the shareholder were likewise settled without company cash, through the 19 December 2026 charge-back. The home office occupancy charge is interim and will be trued up at 31 December 2026. Ending cash of $1,219.90 agrees to the National Bank balance on the Balance Sheet (check = $0.00).</p>
 </div>
 
 <div id="tax" class="panel">
