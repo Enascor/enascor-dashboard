@@ -78,6 +78,21 @@ footer.site p span{color:var(--gold);padding:0 3px}
  .card,.panel,th,.hi td{box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
+<style>
+#income .stmt-subhead td,#bs .stmt-subhead td{font-weight:700;color:var(--navy);padding-top:10px;padding-bottom:6px;background:#f8fafc}
+#income .sticky-first table tr.stmt-subhead td,#bs .sticky-first table tr.stmt-subhead td{background:#f8fafc}
+#income .sticky-first .stmt-subhead .sticky-label,#bs .sticky-first .stmt-subhead .sticky-label{background:#f8fafc;font-weight:700}
+#income .sticky-first table td.stmt-l0,#bs .sticky-first table td.stmt-l0{padding-left:10px}
+#income .sticky-first table td.stmt-l1,#bs .sticky-first table td.stmt-l1{padding-left:24px}
+#income .sticky-first table td.stmt-l2,#bs .sticky-first table td.stmt-l2{padding-left:42px}
+#income .sticky-first table td.stmt-l3,#bs .sticky-first table td.stmt-l3{padding-left:60px}
+#income td.stmt-total:not(.sec),#bs td.stmt-total:not(.sec){font-weight:600}
+@media(max-width:560px){
+ #income .sticky-first table td.stmt-l1,#bs .sticky-first table td.stmt-l1{padding-left:14px}
+ #income .sticky-first table td.stmt-l2,#bs .sticky-first table td.stmt-l2{padding-left:24px}
+ #income .sticky-first table td.stmt-l3,#bs .sticky-first table td.stmt-l3{padding-left:36px}
+}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="inner">
@@ -123,24 +138,24 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <table>
 <tr class="table-head"><th>Item</th><th class="r">Amount</th></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Revenue</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Professional fees</td><td class="r">16,694.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Reimbursable cost recovery (client annual returns)</td><td class="r">506.20</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Other income – Interest income</td><td class="r">0.10</td></tr>
-<tr class="hi"><td>Total Revenue</td><td class="r">17,200.30</td></tr>
+<tr><td class="stmt-l2 stmt-item">Professional fees</td><td class="r">16,694.00</td></tr>
+<tr><td class="stmt-l2 stmt-item">Reimbursable cost recovery (client annual returns)</td><td class="r">506.20</td></tr>
+<tr><td class="stmt-l2 stmt-item">Other income – Interest income</td><td class="r">0.10</td></tr>
+<tr class="hi"><td class="stmt-l1 stmt-total">Total Revenue</td><td class="r">17,200.30</td></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Cost of Sales</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Reimbursable costs (annual returns)</td><td class="r">592.70</td></tr>
-<tr class="hi"><td>Total Cost of Sales</td><td class="r">592.70</td></tr>
-<tr class="hi"><td>Gross Profit</td><td class="r">16,607.60</td></tr>
+<tr><td class="stmt-l2 stmt-item">Reimbursable costs (annual returns)</td><td class="r">592.70</td></tr>
+<tr class="hi"><td class="stmt-l1 stmt-total">Total Cost of Sales</td><td class="r">592.70</td></tr>
+<tr class="hi"><td class="stmt-l0 stmt-total">Gross Profit</td><td class="r">16,607.60</td></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Operating Expenses</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Software and subscriptions</td><td class="r">1,650.93</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Professional development / CPE</td><td class="r">100.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Office and occupancy (home office)</td><td class="r">1,164.48</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Office supplies and admin</td><td class="r">863.18</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Bank fees and service charges</td><td class="r">51.10</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Depreciation</td><td class="r">694.33</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Business Licences, Permits, etc.</td><td class="r">532.05</td></tr>
-<tr class="hi"><td>Total Operating Expenses</td><td class="r">5,056.07</td></tr>
-<tr class="hi"><td>Net Income</td><td class="r">11,551.53</td></tr>
+<tr><td class="stmt-l2 stmt-item">Software and subscriptions</td><td class="r">1,650.93</td></tr>
+<tr><td class="stmt-l2 stmt-item">Professional development / CPE</td><td class="r">100.00</td></tr>
+<tr><td class="stmt-l2 stmt-item">Office and occupancy (home office)</td><td class="r">1,164.48</td></tr>
+<tr><td class="stmt-l2 stmt-item">Office supplies and admin</td><td class="r">863.18</td></tr>
+<tr><td class="stmt-l2 stmt-item">Bank fees and service charges</td><td class="r">51.10</td></tr>
+<tr><td class="stmt-l2 stmt-item">Depreciation</td><td class="r">694.33</td></tr>
+<tr><td class="stmt-l2 stmt-item">Business Licences, Permits, etc.</td><td class="r">532.05</td></tr>
+<tr class="hi"><td class="stmt-l1 stmt-total">Total Operating Expenses</td><td class="r">5,056.07</td></tr>
+<tr class="hi"><td class="stmt-l0 stmt-total">Net Income</td><td class="r">11,551.53</td></tr>
 </table>
 </div>
 <p class="note">Business Licences, Permits, etc. is the one-time AMA incorporation cost of $532.05 (NUANS name search and incorporation filing), reclassified from Professional fees on 31 Dec 2026. Professional fees include invoice 2026-0001 ($10,164.00 collected) and invoices EE-2026-0002 to 0007 ($6,530.00 in fees, EE-2026-0002 to 0006 dated 31 Dec 2026 and EE-2026-0007 dated 28 Dec 2026, including $350.00 for 2489004 Alberta Ltd. bookkeeping services, June to 31 Dec 2026, and $1,600.00 for A.M. Caldwell Professional Corporation EE-2026-0007, December 2026 contract accounting and compilation services billed on 32.00 budgeted client-file hours at $50.00/hr). Reimbursable cost recovery is the $88.05 AMA annual return added to each of the CMO, JVK, QuantumPlace and 2489004 Alberta Ltd. invoices ($352.20), plus the $154.00 QuantumPlace Developments Ltd. reimbursement (cheque #002415 dated 21 Apr 2026, paid to Kerry D A Brookes) for the two 31 Mar 2026 AMA client payments ($506.20). Those two AMA payments ($77.00 each, $154.00) are included in Cost of Sales (reimbursable costs), so the $154.00 nets to zero in net income. Office supplies and admin includes the Herschel laptop sleeve (bag, $36.95) and j5create dual dock (hub, $146.99) bought with the Lenovo laptop at Best Buy on 21 Nov 2026 ($183.94 incl. GST), expensed but tracked on the asset list. Office supplies and admin also includes the 2&times; Samsung 24" monitors ($202.21) and Logitech mouse ($12.59) bought at Best Buy on 23 Dec 2026 (KB-2026-002); the monitors are expensed and tracked on the asset list. Software and subscriptions includes Grok ($139.99, 15 Dec 2026) and the Norton renewal ($131.24, 11 Dec 2026) from KB-2026-002. Home office occupancy is the final $1,164.48 for 28 Mar &ndash; 31 Dec 2026 per KB-2026-002 (the $709.74 interim recorded 19 Dec 2026 plus a $454.74 true-up). Depreciation of $694.33 is 2026 book depreciation on fixed assets (declining balance with the half-year rule: laptop $577.66, printer $50.00, IKEA desk $66.67), recorded as a non-cash year-end adjusting entry. CCA is not recorded in the books.</p>
@@ -153,25 +168,31 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <table>
 <tr class="table-head"><th>Item</th><th class="r">Amount</th></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Assets</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash – National Bank</td><td class="r">2,332.90</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash – Wealthsimple</td><td class="r">1,910.10</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Total cash and cash equivalents</td><td class="r">4,243.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Due from shareholder</td><td class="r">0.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Accounts receivable</td><td class="r">4,844.15</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Computer equipment – laptop (at cost)</td><td class="r">2,100.57</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Office furniture and equipment – printer and IKEA desk (at cost)</td><td class="r">1,166.71</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Fixed assets at cost</td><td class="r">3,267.28</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Less: Accumulated depreciation</td><td class="r">(694.33)</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Fixed assets, net</td><td class="r">2,572.95</td></tr>
-<tr class="hi"><td>Total Assets</td><td class="r">11,660.10</td></tr>
+<tr class="stmt-subhead"><td class="stmt-l1" colspan="2"><span class="sticky-label">Current Assets</span></td></tr>
+<tr class="stmt-subhead"><td class="stmt-l2" colspan="2"><span class="sticky-label">Cash and cash equivalents</span></td></tr>
+<tr><td class="stmt-l3 stmt-item">Cash – National Bank</td><td class="r">2,332.90</td></tr>
+<tr><td class="stmt-l3 stmt-item">Cash – Wealthsimple</td><td class="r">1,910.10</td></tr>
+<tr><td class="stmt-l2 stmt-total">Total cash and cash equivalents</td><td class="r">4,243.00</td></tr>
+<tr class="stmt-subhead"><td class="stmt-l2" colspan="2"><span class="sticky-label">Receivables</span></td></tr>
+<tr><td class="stmt-l3 stmt-item">Due from shareholder</td><td class="r">0.00</td></tr>
+<tr><td class="stmt-l3 stmt-item">Accounts receivable</td><td class="r">4,844.15</td></tr>
+<tr class="stmt-subhead"><td class="stmt-l1" colspan="2"><span class="sticky-label">Fixed Assets (Non-current)</span></td></tr>
+<tr class="stmt-subhead"><td class="stmt-l2" colspan="2"><span class="sticky-label">Fixed assets at cost</span></td></tr>
+<tr><td class="stmt-l3 stmt-item">Computer equipment – laptop (at cost)</td><td class="r">2,100.57</td></tr>
+<tr><td class="stmt-l3 stmt-item">Office furniture and equipment – printer and IKEA desk (at cost)</td><td class="r">1,166.71</td></tr>
+<tr><td class="stmt-l2 stmt-total">Fixed assets at cost</td><td class="r">3,267.28</td></tr>
+<tr><td class="stmt-l2 stmt-item">Less: Accumulated depreciation</td><td class="r">(694.33)</td></tr>
+<tr><td class="stmt-l1 stmt-total">Fixed assets, net</td><td class="r">2,572.95</td></tr>
+<tr class="hi"><td class="stmt-l0 stmt-total">Total Assets</td><td class="r">11,660.10</td></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Liabilities</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Due to shareholder (overpayment credit, KB-2026-002)</td><td class="r">8.57</td></tr>
-<tr class="hi"><td>Total Liabilities</td><td class="r">8.57</td></tr>
+<tr class="stmt-subhead"><td class="stmt-l1" colspan="2"><span class="sticky-label">Current Liabilities</span></td></tr>
+<tr><td class="stmt-l2 stmt-item">Due to shareholder (overpayment credit, KB-2026-002)</td><td class="r">8.57</td></tr>
+<tr class="hi"><td class="stmt-l1 stmt-total">Total Liabilities</td><td class="r">8.57</td></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Equity</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Share capital</td><td class="r">100.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Retained earnings</td><td class="r">11,551.53</td></tr>
-<tr class="hi"><td>Total Equity</td><td class="r">11,651.53</td></tr>
-<tr class="hi"><td>Total Liabilities & Equity</td><td class="r">11,660.10</td></tr>
+<tr><td class="stmt-l2 stmt-item">Share capital</td><td class="r">100.00</td></tr>
+<tr><td class="stmt-l2 stmt-item">Retained earnings</td><td class="r">11,551.53</td></tr>
+<tr class="hi"><td class="stmt-l1 stmt-total">Total Equity</td><td class="r">11,651.53</td></tr>
+<tr class="hi"><td class="stmt-l0 stmt-total">Total Liabilities & Equity</td><td class="r">11,660.10</td></tr>
 </table>
 </div>
 <p class="note"><strong>Cash:</strong> Total cash of $4,243.00 comprises National Bank $2,332.90 (account 00-733-24; earlier online balance of $2,312.90 at 31 Dec 2026 + $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026, pending) and Wealthsimple $1,910.10 (agrees to the Wealthsimple activity CSV; includes the 28 Dec 2026 repayment by Kerry Brookes). See Note 9. <strong>Shareholder account:</strong> $9,000.00 advanced 26 Oct 2026, less the $6,366.11 charge-back invoice of 19 Dec 2026 applied against the advance, less the $1,410.00 cash repayment of 28 Dec 2026 received in Wealthsimple (Interac e-Transfer ref CAfnGRSr), less the $20.00 cash repayment of 31 Dec 2026 received in National Bank (Interac e-Transfer 767622332, pending) = $1,203.89; plus EE-2026-0006 $438.05, which Kerry Brookes paid for 2489004 Alberta Ltd. (Paul Bailey) and offset against the advance, = $1,641.94; less the final charge-back KB-2026-002 of $1,650.51 (31 Dec 2026, applied against the advance) = $8.57 owed by Enascor to Kerry, shown as Due to shareholder. The earlier $1,500 Wealthsimple transfer was cancelled (bank complications) and is not recorded. <strong>Accounts receivable</strong> of $4,844.15 is EE-2026-0002 to 0005; EE-2026-0006 ($438.05) was settled by the offset. <strong>Due to shareholder</strong> is the $8.57 overpayment credit; the $709.74 home office interim was settled by KB-2026-002. Fixed assets are shown net of depreciation: cost $3,267.28 (laptop $2,100.57 + printer and IKEA desk $1,166.71) less accumulated depreciation $694.33 = $2,572.95. The laptop bag ($36.95) and hub ($146.99) from the same Best Buy receipt are expensed and tracked on the Assets tab.</p>
