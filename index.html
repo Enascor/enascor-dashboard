@@ -195,7 +195,7 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <tr class="stmt-subhead"><td class="stmt-l2" colspan="2"><span class="sticky-label">Receivables</span></td></tr>
 <tr><td class="stmt-l3 stmt-item">Due from shareholder</td><td class="r">0.00</td></tr>
 <tr><td class="stmt-l3 stmt-item">Accounts receivable</td><td class="r">4,844.15</td></tr>
-<tr><td class="stmt-l2 stmt-item">Prepaid expenses (<a href="#note11" onclick="show('notes')">Note 11</a>)</td><td class="r">841.97</td></tr>
+<tr><td class="stmt-l2 stmt-item">Prepaid expenses (<a href="#note5" onclick="show('notes')">Note 5</a>)</td><td class="r">841.97</td></tr>
 <tr class="stmt-subhead"><td class="stmt-l1" colspan="2"><span class="sticky-label">Fixed Assets (Non-current)</span></td></tr>
 <tr class="stmt-subhead"><td class="stmt-l2" colspan="2"><span class="sticky-label">Fixed assets at cost</span></td></tr>
 <tr><td class="stmt-l3 stmt-item">Computer equipment – laptop (at cost)</td><td class="r">2,100.57</td></tr>
@@ -216,8 +216,8 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <tr class="hi"><td class="stmt-l0 stmt-total">Total Liabilities & Equity</td><td class="r">12,502.07</td></tr>
 </table>
 </div>
-<p class="note"><strong>Prepaid expenses:</strong> See <a href="#note11" onclick="show('notes')">Note 11</a> for the breakdown.</p>
-<p class="note"><strong>Cash:</strong> Total cash of $4,243.00 comprises National Bank $2,332.90 (account 00-733-24; earlier online balance of $2,312.90 at 31 Dec 2026 + $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026, pending) and Wealthsimple $1,910.10 (agrees to the Wealthsimple activity CSV; includes the 28 Dec 2026 repayment by Kerry Brookes). See Note 9. <strong>Shareholder account:</strong> $9,000.00 advanced 26 Oct 2026, less the $6,366.11 charge-back invoice of 19 Dec 2026 applied against the advance, less the $1,410.00 cash repayment of 28 Dec 2026 received in Wealthsimple (Interac e-Transfer ref CAfnGRSr), less the $20.00 cash repayment of 31 Dec 2026 received in National Bank (Interac e-Transfer 767622332, pending) = $1,203.89; plus EE-2026-0006 $438.05, which Kerry Brookes paid for 2489004 Alberta Ltd. (Paul Bailey) and offset against the advance, = $1,641.94; less the final charge-back KB-2026-002 of $1,650.51 (31 Dec 2026, applied against the advance) = $8.57 owed by Enascor to Kerry, shown as Due to shareholder. The earlier $1,500 Wealthsimple transfer was cancelled (bank complications) and is not recorded. <strong>Accounts receivable</strong> of $4,844.15 is EE-2026-0002 to 0005; EE-2026-0006 ($438.05) was settled by the offset. <strong>Due to shareholder</strong> is the $8.57 overpayment credit; the $709.74 home office interim was settled by KB-2026-002. Fixed assets are shown net of depreciation: cost $3,267.28 (laptop $2,100.57 + printer and IKEA desk $1,166.71) less accumulated depreciation $694.33 = $2,572.95. The laptop bag ($36.95) and hub ($146.99) from the same Best Buy receipt are expensed and tracked on the Assets tab.</p>
+<p class="note"><strong>Prepaid expenses:</strong> See <a href="#note5" onclick="show('notes')">Note 5</a> for the breakdown.</p>
+<p class="note"><strong>Cash:</strong> Total cash of $4,243.00 comprises National Bank $2,332.90 (account 00-733-24; earlier online balance of $2,312.90 at 31 Dec 2026 + $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026, pending) and Wealthsimple $1,910.10 (agrees to the Wealthsimple activity CSV; includes the 28 Dec 2026 repayment by Kerry Brookes). See Note 3. <strong>Shareholder account:</strong> $9,000.00 advanced 26 Oct 2026, less the $6,366.11 charge-back invoice of 19 Dec 2026 applied against the advance, less the $1,410.00 cash repayment of 28 Dec 2026 received in Wealthsimple (Interac e-Transfer ref CAfnGRSr), less the $20.00 cash repayment of 31 Dec 2026 received in National Bank (Interac e-Transfer 767622332, pending) = $1,203.89; plus EE-2026-0006 $438.05, which Kerry Brookes paid for 2489004 Alberta Ltd. (Paul Bailey) and offset against the advance, = $1,641.94; less the final charge-back KB-2026-002 of $1,650.51 (31 Dec 2026, applied against the advance) = $8.57 owed by Enascor to Kerry, shown as Due to shareholder. The earlier $1,500 Wealthsimple transfer was cancelled (bank complications) and is not recorded. <strong>Accounts receivable</strong> of $4,844.15 is EE-2026-0002 to 0005; EE-2026-0006 ($438.05) was settled by the offset. <strong>Due to shareholder</strong> is the $8.57 overpayment credit; the $709.74 home office interim was settled by KB-2026-002. Fixed assets are shown net of depreciation: cost $3,267.28 (laptop $2,100.57 + printer and IKEA desk $1,166.71) less accumulated depreciation $694.33 = $2,572.95. The laptop bag ($36.95) and hub ($146.99) from the same Best Buy receipt are expensed and tracked on the Assets tab.</p>
 </div>
 
 <div id="cf" class="panel">
@@ -226,32 +226,71 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <table>
 <tr class="table-head"><th>Item</th><th class="r">Amount</th></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Cash flows from operating activities</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash received from customers</td><td class="r">11,764.00</td></tr>
+<tr class="stmt-subhead"><td colspan="2"><span class="sticky-label">&nbsp;&nbsp;&nbsp;&nbsp;Cash received from customers</span></td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Deposits to company bank accounts</td><td class="r">11,764.00</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;EE-2026-0006 collected by the shareholder and offset against the advance</td><td class="r">438.05</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;QuantumPlace reimbursement (cheque #002415) paid to the shareholder</td><td class="r">154.00</td></tr>
+<tr class="hi"><td>&nbsp;&nbsp;&nbsp;&nbsp;Total cash received from customers</td><td class="r">12,356.05</td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Interest income (Wealthsimple)</td><td class="r">0.10</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash paid for operating expenses (bank fees)</td><td class="r">(51.10)</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Expenses and assets paid personally by shareholder (non-cash)</td><td class="r">0.00</td></tr>
-<tr class="hi"><td>Net cash from operating activities</td><td class="r">11,713.00</td></tr>
+<tr class="stmt-subhead"><td colspan="2"><span class="sticky-label">&nbsp;&nbsp;&nbsp;&nbsp;Cash paid for operating expenses</span></td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bank fees paid from company bank accounts</td><td class="r">(51.10)</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Operating expenses paid through shareholder advance</td><td class="r">(4,061.37)</td></tr>
+<tr class="hi"><td>&nbsp;&nbsp;&nbsp;&nbsp;Total cash paid for operating expenses</td><td class="r">(4,112.47)</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Prepaid expenses paid through shareholder advance</td><td class="r">(841.97)</td></tr>
+<tr class="hi"><td>Net cash from operating activities</td><td class="r">7,401.71</td></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Cash flows from investing activities</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Purchase of equipment (paid by shareholder, non-cash)</td><td class="r">0.00</td></tr>
-<tr class="hi"><td>Net cash from investing activities</td><td class="r">0.00</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Purchase of equipment (paid through shareholder advance)</td><td class="r">(3,267.28)</td></tr>
+<tr class="hi"><td>Net cash from investing activities</td><td class="r">(3,267.28)</td></tr>
 <tr><td class="sec" colspan="2"><span class="sticky-label">Cash flows from financing activities</span></td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Owner contributions</td><td class="r">100.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Advances to shareholder, 26 Oct 2026 (National Bank)</td><td class="r">(9,000.00)</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Repayment by shareholder, 28 Dec 2026 (Wealthsimple)</td><td class="r">1,410.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Repayment by shareholder, 31 Dec 2026 (National Bank)</td><td class="r">20.00</td></tr>
-<tr class="hi"><td>Net cash from financing activities</td><td class="r">(7,470.00)</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Share capital issued</td><td class="r">100.00</td></tr>
+<tr class="stmt-subhead"><td colspan="2"><span class="sticky-label">&nbsp;&nbsp;&nbsp;&nbsp;Shareholder advance</span></td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Advance to shareholder, 26 Oct 2026 (National Bank)</td><td class="r">(9,000.00)</td></tr>
+<tr class="stmt-subhead"><td colspan="2"><span class="sticky-label">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Advance refunded by shareholder</span></td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Refund received 28 Dec 2026 (Wealthsimple)</td><td class="r">1,410.00</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Refund received 31 Dec 2026 (National Bank)</td><td class="r">20.00</td></tr>
+<tr class="hi"><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Total advance refunded by shareholder</td><td class="r">1,430.00</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Advance used by the business, presented by nature in operating and investing activities</td><td class="r">7,578.57</td></tr>
+<tr class="hi"><td>&nbsp;&nbsp;&nbsp;&nbsp;Net shareholder advance (overpayment credit due to shareholder, financing inflow)</td><td class="r">8.57</td></tr>
+<tr class="hi"><td>Net cash from financing activities</td><td class="r">108.57</td></tr>
 <tr class="hi"><td>Net increase (decrease) in cash</td><td class="r">4,243.00</td></tr>
 <tr><td>Cash at beginning of period</td><td class="r">0.00</td></tr>
 <tr class="hi"><td>Cash at end of period</td><td class="r">4,243.00</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash – National Bank</td><td class="r">2,332.90</td></tr>
-<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash – Wealthsimple</td><td class="r">1,910.10</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash &ndash; National Bank</td><td class="r">2,332.90</td></tr>
+<tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Cash &ndash; Wealthsimple</td><td class="r">1,910.10</td></tr>
 <tr><td>Total cash per Balance Sheet</td><td class="r">4,243.00</td></tr>
 <tr class="hi"><td>Check (should be zero)</td><td class="r">0.00</td></tr>
 </table>
 </div>
-<p class="note">Items paid personally by the shareholder and the 19 Dec 2026 charge-back (applied against the advance) do not move company cash. The 19 Dec 2026 charge-back is a non-cash settlement. Book depreciation ($694.33, 31 Dec 2026 adjusting entry) is non-cash and is not included in cash flows. The 2026 current income tax of $1,253.23 accrued at 31 Dec 2026 (income tax expense and income taxes payable, Note 8) is non-cash in 2026 and has no effect on cash flows; it is paid in March 2027. The 28 Dec 2026 repayment of $1,410.00 by Kerry Brookes (Interac e-Transfer ref CAfnGRSr) was deposited into Wealthsimple and is included in financing activities.</p>
-<p class="note"><strong>Reconciliation of non-cash items:</strong> The following do not involve National Bank cash movements: book depreciation of $694.33; the 2026 current income tax of $1,253.23 accrued at 31 Dec 2026 as income taxes payable; year-end accrued accounts receivable of $4,844.15 (invoices EE-2026-0002 to 0005 dated 31 Dec 2026, not yet collected; EE-2026-0006 $438.05 was settled by offset against the shareholder advance); the home office occupancy of $1,164.48 owed to the shareholder; and the shareholder charge-backs of $6,366.11 (19 Dec 2026) and $1,650.51 (KB-2026-002, 31 Dec 2026) applied against the $9,000.00 advance ($100.00 + $8,900.00 on 26 Oct 2026). Cash received from customers is the $10,164.00 deposit for invoice 2026-0001 plus the $1,600.00 collected on 31 Dec 2026 for EE-2026-0007 from A.M. Caldwell Professional Corporation. Ending cash of $4,243.00 reconciles to the Balance Sheet: National Bank $2,332.90 (account 00-733-24; earlier online balance of $2,312.90 at 31 Dec 2026 + $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026, pending) + Wealthsimple $1,910.10; check = $0.00. See Notes 7 and 9 on the Notes tab.</p>
-<p class="note"><strong>Prepaid expenses.</strong> Prepaid expenses total $841.97: the $131.24 Norton 360 Deluxe annual subscription, purchased 11 Dec 2026, covering 15 Jan 2027 to 14 Jan 2028 and expensed evenly over January&ndash;December 2027, plus the 2027 portions of three annual subscriptions deferred from 2026 under ITA 18(9): Malwarebytes $44.18 ($125.99 &times; 128/365; term 9 May 2026 &ndash; 8 May 2027), Nitro PDF Standard $66.00 ($177.13 &times; 136/365; term 17 May 2026 &ndash; 16 May 2027) and Quo (OpenPhone) $600.55 ($791.34 &times; 277/365; term 5 Oct 2026 &ndash; 4 Oct 2027). The deferred amounts reduce 2026 software expense and are expensed in 2027 in the months they relate to. Paid by the shareholder and included in KB-2026-002; no effect on company cash.</p>
+<p class="note">The $9,000.00 shareholder advance paid from National Bank on 26 Oct 2026 was used by Kerry Brookes, acting for the company, to pay company expenses, prepaid subscriptions and equipment on the company&rsquo;s behalf. The charge-back invoices of $6,366.11 (19 Dec 2026) and $1,650.51 (KB-2026-002, 31 Dec 2026) were applied against the advance, and the EE-2026-0006 offset of $438.05 (a client invoice Kerry collected personally) was netted too. The advance is therefore presented by what it was used for: operating expenses and prepaid expenses paid through the shareholder advance are operating cash outflows, and the capitalized equipment ($3,267.28: laptop $2,100.57; printer and IKEA desk $1,166.71 from the 28 Mar 2026 bill of sale) is an investing cash outflow. Customer amounts collected through the shareholder (EE-2026-0006 $438.05 and the $154.00 QuantumPlace reimbursement, cheque #002415) are operating cash receipts. The $1,410.00 refund (28 Dec 2026, Wealthsimple, Interac e-Transfer ref CAfnGRSr) and the $20.00 refund (31 Dec 2026, National Bank, Interac e-Transfer 767622332) are the only shareholder cash items in financing. They are shown as the advance to shareholder, less the advance refunded, less the portion used by the business. The $8.57 overpayment credit owing to Kerry (Due to shareholder) is presented as a financing inflow. Book depreciation ($694.33, 31 Dec 2026 adjusting entry) and the 2026 current income tax of $1,253.23 accrued at 31 Dec 2026 (income taxes payable, Note 8) remain non-cash in 2026; the tax is paid in March 2027. Cash received from customers includes the 31 Dec 2026 collection of $1,600.00 for EE-2026-0007. The 25 Nov 2026 transfer of $500.00 from National Bank to Wealthsimple nets to zero in total cash.</p>
+<p class="note"><strong>Reconciliation of the $9,000.00 shareholder advance by use</strong></p>
+<div class="scroll sticky-first">
+<table>
+<tr class="table-head"><th>Use of the advance</th><th class="r">Amount</th></tr>
+<tr><td>Operating expenses paid through shareholder advance</td><td class="r">4,061.37</td></tr>
+<tr><td>Prepaid expenses paid through shareholder advance</td><td class="r">841.97</td></tr>
+<tr><td>Equipment purchased (paid through shareholder advance)</td><td class="r">3,267.28</td></tr>
+<tr><td>Advance refunded by shareholder ($1,410.00 + $20.00)</td><td class="r">1,430.00</td></tr>
+<tr><td>Less: customer receipts collected through the shareholder (EE-2026-0006 $438.05 + QuantumPlace $154.00)</td><td class="r">(592.05)</td></tr>
+<tr><td>Less: overpayment credit due to shareholder</td><td class="r">(8.57)</td></tr>
+<tr class="hi"><td>Total shareholder advance, 26 Oct 2026</td><td class="r">9,000.00</td></tr>
+</table>
+</div>
+<p class="note">Operating expenses paid through the shareholder advance of $4,061.37: software and subscriptions $808.96 (after deferring the $710.73 of 2027 portions to prepaid expenses), office supplies and admin $863.18 (including the monitors, laptop bag and hub, which are expensed), home office rent $1,164.48, AMA incorporation costs $532.05, client annual returns $592.70 and professional development $100.00. Prepaid expenses of $841.97: Norton 360 Deluxe $131.24 plus the deferred 2027 portions of Malwarebytes $44.18, Nitro PDF $66.00 and Quo $600.55.</p>
+<p class="note"><strong>Reconciliation of net income to net cash from operating activities (indirect method)</strong></p>
+<div class="scroll sticky-first">
+<table>
+<tr class="table-head"><th>Item</th><th class="r">Amount</th></tr>
+<tr><td>Net income</td><td class="r">11,140.27</td></tr>
+<tr><td>Add: book depreciation (non-cash)</td><td class="r">694.33</td></tr>
+<tr><td>Add: income taxes payable accrued (non-cash in 2026)</td><td class="r">1,253.23</td></tr>
+<tr><td>Less: increase in accounts receivable</td><td class="r">(4,844.15)</td></tr>
+<tr><td>Less: increase in prepaid expenses</td><td class="r">(841.97)</td></tr>
+<tr><td>Shareholder items: expenses, prepaids and customer receipts settled through the advance are classified by nature above; no further adjustment</td><td class="r">0.00</td></tr>
+<tr class="hi"><td>Net cash from operating activities</td><td class="r">7,401.71</td></tr>
+</table>
+</div>
+<p class="note">Ending cash of $4,243.00 reconciles to the Balance Sheet: National Bank $2,332.90 (account 00-733-24; earlier online balance of $2,312.90 at 31 Dec 2026 + $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026, pending) + Wealthsimple $1,910.10; check = $0.00. See Notes 10 and 3 on the Notes tab.</p>
+<p class="note"><strong>Prepaid expenses.</strong> Prepaid expenses total $841.97: the $131.24 Norton 360 Deluxe annual subscription, purchased 11 Dec 2026, covering 15 Jan 2027 to 14 Jan 2028 and expensed evenly over January&ndash;December 2027, plus the 2027 portions of three annual subscriptions deferred from 2026 under ITA 18(9): Malwarebytes $44.18 ($125.99 &times; 128/365; term 9 May 2026 &ndash; 8 May 2027), Nitro PDF Standard $66.00 ($177.13 &times; 136/365; term 17 May 2026 &ndash; 16 May 2027) and Quo (OpenPhone) $600.55 ($791.34 &times; 277/365; term 5 Oct 2026 &ndash; 4 Oct 2027). The deferred amounts reduce 2026 software expense and are expensed in 2027 in the months they relate to. They were paid through the shareholder advance and are included in operating cash outflows.</p>
 </div>
 
 <div id="notes" class="panel">
@@ -259,7 +298,7 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <p class="note" style="margin-top:0">Enascor Enterprise Ltd. &middot; For the year ended 31 December 2026 &middot; Amounts in Canadian dollars.</p>
 
 <h3 class="nh">Note 1 &mdash; Nature of Operations and Basis of Presentation</h3>
-<p class="note">Enascor Enterprise Ltd. is an Alberta corporation (Alberta Corp. #2028029755), incorporated 28 March 2026, providing bookkeeping and accounting services, including year-end financial compilations for clients, in Calgary, Alberta. The fiscal year-end is 31 December. Revenue and expenses are presented on the accrual basis: the six client invoices (EE-2026-0002 to 0006 dated 31 December 2026 and EE-2026-0007 dated 28 December 2026) are included in revenue. EE-2026-0007 was paid in full on 31 December 2026, and EE-2026-0006 ($438.05) was settled by offset against the shareholder advance; EE-2026-0002 to 0005 remain in accounts receivable. These are unaudited internal management financial statements prepared from the corporate workbook; they are not an audit or review engagement. The financial statements presented are the Income Statement for the year ended 31 December 2026, the Balance Sheet as at 31 December 2026, the Statement of Cash Flows for the year ended 31 December 2026, and the unaudited 2027 Budget for the year ending 31 December 2027 (Note 10). Amounts are in Canadian dollars. Client invoices are issued with no GST (terms: Net 15 &middot; No GST).</p>
+<p class="note">Enascor Enterprise Ltd. is an Alberta corporation (Alberta Corp. #2028029755), incorporated 28 March 2026, providing bookkeeping and accounting services, including year-end financial compilations for clients, in Calgary, Alberta. The fiscal year-end is 31 December. Revenue and expenses are presented on the accrual basis: the six client invoices (EE-2026-0002 to 0006 dated 31 December 2026 and EE-2026-0007 dated 28 December 2026) are included in revenue. EE-2026-0007 was paid in full on 31 December 2026, and EE-2026-0006 ($438.05) was settled by offset against the shareholder advance; EE-2026-0002 to 0005 remain in accounts receivable. These are unaudited internal management financial statements prepared from the corporate workbook; they are not an audit or review engagement. The financial statements presented are the Income Statement for the year ended 31 December 2026, the Balance Sheet as at 31 December 2026, the Statement of Cash Flows for the year ended 31 December 2026, and the unaudited 2027 Budget for the year ending 31 December 2027 (Note 11). Amounts are in Canadian dollars. Client invoices are issued with no GST (terms: Net 15 &middot; No GST).</p>
 
 <h3 class="nh">Note 2 &mdash; Summary of Significant Accounting Policies</h3>
 <p class="note"><strong>Revenue recognition.</strong> Professional fees and reimbursable client filing recoveries are recognized on the accrual basis when earned or billed: professional fees $16,694.00, reimbursable cost recovery $506.20 and Wealthsimple interest income (other income) $0.10, total revenue $17,200.30. Reimbursable cost recovery includes the $88.05 AMA annual return added to each of the CMO, JVK, QuantumPlace and 2489004 Alberta Ltd. invoices ($352.20) plus the $154.00 QuantumPlace Developments Ltd. reimbursement (cheque #002415 dated 21 April 2026, paid to Kerry D A Brookes). Client annual return costs of $592.70 are presented as Cost of Sales; Gross Profit is $16,607.60, and operating expenses are $4,214.10.</p>
@@ -267,7 +306,18 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <p class="note"><strong>Prepaid expenses.</strong> Prepaid expenses total $841.97: the $131.24 Norton 360 Deluxe annual subscription, purchased 11 Dec 2026, covering 15 Jan 2027 to 14 Jan 2028 and expensed evenly over January&ndash;December 2027, plus the 2027 portions of three annual subscriptions deferred from 2026 under ITA 18(9): Malwarebytes $44.18 ($125.99 &times; 128/365; term 9 May 2026 &ndash; 8 May 2027), Nitro PDF Standard $66.00 ($177.13 &times; 136/365; term 17 May 2026 &ndash; 16 May 2027) and Quo (OpenPhone) $600.55 ($791.34 &times; 277/365; term 5 Oct 2026 &ndash; 4 Oct 2027). The deferred amounts reduce 2026 software expense and are expensed in 2027 in the months they relate to.</p>
 <p class="note"><strong>Income taxes.</strong> Income tax is estimated at the combined small business rate of 11% for 2026 and 2027: 9% federal (T2, paid to CRA) and 2% Alberta (AT1, paid to Alberta TRA). For tax, Schedule 1 adds back book depreciation of $694.33 and deducts tax CCA of $1,694.82 instead (laptop Class 50 $1,605.64, full first-year expensing prorated for the 279-day first tax year; printer $38.22 and IKEA desk $50.96, Class 8, half-year rule prorated for the short year). Taxable income is $11,393.01 and current income tax is $1,253.23 (federal $1,025.37 and Alberta $227.86). The 2026 current income tax is accrued at 31 December 2026: income tax expense is deducted on the Income Statement and Income taxes payable is recorded as a current liability on the Balance Sheet. The $841.97 of prepaid expenses (Norton 360 Deluxe $131.24 and the deferred 2027 portions of the Malwarebytes, Nitro PDF and Quo subscriptions, $710.73) is also excluded from 2026 taxable income. See Note 8 for the accrual, the federal and Alberta split and where to pay.</p>
 
-<h3 class="nh">Note 3 &mdash; Accounts Receivable ($4,844.15)</h3>
+<h3 class="nh">Note 3 &mdash; Cash and Cash Equivalents ($4,243.00)</h3>
+<div class="scroll sticky-first">
+<table>
+<tr class="table-head"><th>Account</th><th class="r">Amount</th></tr>
+<tr><td>Cash &ndash; National Bank (account 00-733-24; includes 31 Dec 2026 client payment)</td><td class="r">2,332.90</td></tr>
+<tr><td>Cash &ndash; Wealthsimple</td><td class="r">1,910.10</td></tr>
+<tr class="hi"><td>Total cash and cash equivalents</td><td class="r">4,243.00</td></tr>
+</table>
+</div>
+<p class="note">National Bank at 31 Dec 2026 = $2,332.90 (online balance $2,312.90 + $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026, pending; Interac e-Transfer 767622332). The online balance of $2,312.90 consisted of $1,219.90 per the statement ending 31 October 2026, less the 25 November 2026 transfer of $500.00 to Wealthsimple and the November 2026 bank fee of $7.00 (date estimated from the month-end pattern), plus the $1,600.00 collected on 31 December 2026 for EE-2026-0007 from A.M. Caldwell Professional Corporation (Interac e-Transfer 767615479). Wealthsimple agrees to $1,910.10 per the Wealthsimple activity CSV: the $500.00 transfer from National Bank on 25 November 2026, $0.10 interest recorded on 1 December 2026 (the November 2026 Wealthsimple statement, which confirms the $500.00 transfer posted on 25 November 2026, closes at $500.00 on 30 November 2026) and $1,410.00 received on 28 December 2026 from Kerry Brookes by Interac e-Transfer (ref CAfnGRSr, sent from Simplii Financial) as a repayment of the amount due from the shareholder (Note 7). The December 2026 National Bank fee had not posted and is not recorded. Total cash agrees to ending cash on the Statement of Cash Flows.</p>
+
+<h3 class="nh">Note 4 &mdash; Accounts Receivable ($4,844.15)</h3>
 <div class="scroll sticky-first">
 <table>
 <tr class="table-head"><th>Client</th><th>Invoice</th><th>Invoice date</th><th>Due date</th><th class="r">Amount</th></tr>
@@ -282,7 +332,21 @@ footer.site p span{color:var(--gold);padding:0 3px}
 </div>
 <p class="note">EE-2026-0002 to 0006 are dated 31 December 2026 and due 15 January 2027; EE-2026-0007 is dated 28 December 2026 and due 12 January 2027. All are terms Net 15, no GST. CMO, JVK, QuantumPlace and 2489004 Alberta Ltd. each include the $88.05 reimbursable AMA Alberta corporate annual return. A.M. Caldwell Professional Corporation EE-2026-0007 ($1,600.00) bills December 2026 contract accounting and compilation services on 32.00 budgeted client-file hours at $50.00/hr. It was paid in full on 31 December 2026 by Interac e-Transfer 767615479; amounts above are outstanding balances.</p>
 
-<h3 class="nh">Note 4 &mdash; Capital Assets ($3,267.28 cost; $694.33 accumulated depreciation; $2,572.95 net)</h3>
+<h3 class="nh" id="note5">Note 5 &mdash; Prepaid Expenses ($841.97)</h3>
+<div class="scroll sticky-first">
+<table>
+<tr class="table-head"><th>Item</th><th>Term</th><th class="r">Amount</th></tr>
+<tr><td class="sec" colspan="3"><span class="sticky-label">Prepaid expenses at 31 December 2026</span></td></tr>
+<tr><td class="stmt-l3 stmt-item">Norton 360 Deluxe</td><td>15 Jan 2027&ndash;14 Jan 2028</td><td class="r">131.24</td></tr>
+<tr><td class="stmt-l3 stmt-item">Malwarebytes &ndash; 2027 portion</td><td>9 May 2026&ndash;8 May 2027</td><td class="r">44.18</td></tr>
+<tr><td class="stmt-l3 stmt-item">Nitro PDF Standard &ndash; 2027 portion</td><td>17 May 2026&ndash;16 May 2027</td><td class="r">66.00</td></tr>
+<tr><td class="stmt-l3 stmt-item">Quo (OpenPhone) &ndash; 2027 portion</td><td>5 Oct 2026&ndash;4 Oct 2027</td><td class="r">600.55</td></tr>
+<tr class="hi"><td colspan="2"><span class="sticky-label">Total prepaid expenses</span></td><td class="r">841.97</td></tr>
+</table>
+</div>
+<p class="note">Annual subscriptions are deferred by days under ITA 18(9) and expensed in 2027.</p>
+
+<h3 class="nh">Note 6 &mdash; Capital Assets ($3,267.28 cost; $694.33 accumulated depreciation; $2,572.95 net)</h3>
 <div class="scroll sticky-first">
 <table>
 <tr class="table-head"><th>Asset</th><th>Class</th><th class="r">Cost</th><th class="r">Accumulated depreciation</th><th class="r">Net book value</th></tr>
@@ -293,7 +357,7 @@ footer.site p span{color:var(--gold);padding:0 3px}
 </div>
 <p class="note">The laptop was capitalized at $2,100.57 (laptop $1,999.99 + environmental handling fee $0.55 + GST). Office furniture and equipment is the printer $500.00 and the IKEA desk and accessories $666.71. A further $784.46 of expensed items is tracked on the Assets tab and is not included in capital assets.</p>
 
-<h3 class="nh">Note 5 &mdash; Due from / Due to Shareholder</h3>
+<h3 class="nh">Note 7 &mdash; Due from / Due to Shareholder</h3>
 <div class="scroll sticky-first">
 <table>
 <tr class="table-head"><th>Item</th><th class="r">Amount</th></tr>
@@ -312,25 +376,6 @@ footer.site p span{color:var(--gold);padding:0 3px}
 </div>
 <p class="note"><strong>Shareholder account.</strong> The $9,000.00 short-term advance was paid to the shareholder on 26 October 2026 ($100.00 + $8,900.00). The 19 December 2026 charge-back invoice of $6,366.11 reimburses corporate costs paid personally by the shareholder, including capital assets, software and client filings, net of the $154.00 QuantumPlace cheque #002415 paid directly to Kerry, and was applied against the advance. On 28 December 2026 Kerry Brookes repaid a further $1,410.00 by Interac e-Transfer (ref CAfnGRSr) from Simplii Financial to Enascor's Wealthsimple account. On 31 December 2026 Kerry Brookes repaid another $20.00 by Interac e-Transfer (767622332) to National Bank (pending), leaving $1,203.89. The earlier $1,500 Wealthsimple transfer was cancelled (bank complications) and is not recorded. EE-2026-0006 ($438.05) to 2489004 Alberta Ltd. was paid by Kerry Brookes for Paul Bailey, and on 24 December 2026 she chose to offset it against the advance, bringing the balance to $1,641.94. The final 2026 charge-back, KB-2026-002 dated 31 December 2026 ($1,650.51: home office occupancy / rent $1,164.48, Samsung monitors $202.21, Logitech mouse $12.59, Grok $139.99 and Norton 360 Deluxe renewal $131.24 (recorded as prepaid expenses); no GST), was applied against the advance and marked paid in full. The balance is $8.57 owed by Enascor to Kerry, presented as Due to shareholder. Under the shareholder-loan rule in subsection 15(2) of the Income Tax Act, a loan to a shareholder is generally included in the shareholder&rsquo;s income unless it is repaid within one year after the end of the corporation&rsquo;s tax year in which the loan was made; for this loan that is by 31 December 2027. At 31 December 2026 nothing is due from the shareholder.</p>
 <p class="note"><strong>Due to shareholder ($8.57).</strong> Overpayment credit arising on settlement of KB-2026-002: $1,641.94 less $1,650.51. The $709.74 interim home office occupancy accrual of 19 December 2026 was trued up to the final $1,164.48 (additional $454.74) and settled by KB-2026-002. The credit is to be refunded or applied to the next charge-back.</p>
-
-<h3 class="nh">Note 6 &mdash; Share Capital ($100.00)</h3>
-<p class="note">100 Class A voting shares issued at $1.00 per share (confirmed by Kerry, 1 Jan 2027). The initial $100.00 deposit was made on 24 April 2026.</p>
-
-<h3 class="nh">Note 7 &mdash; Non-Cash Transactions and Year-End True-Ups</h3>
-<div class="scroll sticky-first">
-<table>
-<tr class="table-head"><th>Non-cash item</th><th class="r">Amount</th></tr>
-<tr><td>Book depreciation (31 Dec 2026 adjusting entry)</td><td class="r">694.33</td></tr>
-<tr><td>Current income tax accrued (31 Dec 2026 adjusting entries: federal $1,025.37 + Alberta $227.86)</td><td class="r">1,253.23</td></tr>
-<tr><td>Shareholder charge-back applied against the $9,000.00 advance (19 Dec 2026)</td><td class="r">6,366.11</td></tr>
-<tr><td>Shareholder charge-back KB-2026-002 applied against the advance (31 Dec 2026)</td><td class="r">1,650.51</td></tr>
-<tr><td>EE-2026-0006 reclassified from accounts receivable to the shareholder account (offset)</td><td class="r">438.05</td></tr>
-<tr><td>Accrued accounts receivable (invoices EE-2026-0002 to 0005 dated 31 Dec 2026)</td><td class="r">4,844.15</td></tr>
-<tr><td>Home office occupancy owed to shareholder (final, incl. $709.74 interim)</td><td class="r">1,164.48</td></tr>
-</table>
-</div>
-<p class="note">These items do not involve National Bank cash movements and are excluded from the direct-method Statement of Cash Flows. Expenses and capital assets paid personally by the shareholder were likewise settled without company cash, through the 19 December 2026 charge-back. The home office occupancy charge was trued up to $1,164.48 at 31 December 2026 and settled by KB-2026-002. Ending cash of $4,243.00 agrees to the combined National Bank balance ($2,332.90, including the pending $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026) and Wealthsimple balance ($1,910.10) on the Balance Sheet (check = $0.00).</p>
-<p class="note"><strong>Prepaid expenses.</strong> Prepaid expenses total $841.97: the $131.24 Norton 360 Deluxe annual subscription, purchased 11 Dec 2026, covering 15 Jan 2027 to 14 Jan 2028 and expensed evenly over January&ndash;December 2027, plus the 2027 portions of three annual subscriptions deferred from 2026 under ITA 18(9): Malwarebytes $44.18 ($125.99 &times; 128/365; term 9 May 2026 &ndash; 8 May 2027), Nitro PDF Standard $66.00 ($177.13 &times; 136/365; term 17 May 2026 &ndash; 16 May 2027) and Quo (OpenPhone) $600.55 ($791.34 &times; 277/365; term 5 Oct 2026 &ndash; 4 Oct 2027). The deferred amounts reduce 2026 software expense and are expensed in 2027 in the months they relate to. Paid by the shareholder and included in KB-2026-002; the settlement is unchanged.</p>
 
 <h3 class="nh">Note 8 &mdash; Income Taxes (accrued $1,253.23)</h3>
 <p class="note">Enascor Enterprise Ltd. is a Canadian-controlled private corporation (CCPC) in Alberta. The 2026 current income tax of $1,253.23 is accrued at 31 December 2026: the Income Statement deducts the provision for income taxes &ndash; current, split into federal income tax (CRA) $1,025.37 and Alberta income tax (TRA) $227.86, and the Balance Sheet records Income taxes payable of $1,253.23 as a current liability. The accrual is non-cash in 2026. Both balances are due 31 March 2027; the March 2027 payment settles the payable and is not a 2027 expense.</p>
@@ -356,18 +401,27 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <p class="note">The accrual is based on this reconciliation. Book depreciation of $694.33 is added back and tax CCA of $1,694.82 is deducted instead, which is a timing difference between book depreciation and CCA. The printer and desk were Kerry Brookes&#39;s own assets sold to her wholly owned corporation, so the accelerated investment incentive does not apply to them (Reg. 1104(4) excludes property previously owned by the taxpayer or a non-arm&#39;s-length person) and the half-year rule applies. The laptop was bought new from Best Buy, so it qualifies for full first-year expensing. Both are prorated for the 279-day first tax year (28 Mar &ndash; 31 Dec 2026) under Reg. 1100(3). Book depreciation of $694.33 is unchanged. The laptop bag ($36.95) and hub ($146.99) are expensed, so they reduce net income instead of CCA. See the Tax tab.</p>
 <p class="note"><strong>Prepaid expenses.</strong> Prepaid expenses total $841.97: the $131.24 Norton 360 Deluxe annual subscription, purchased 11 Dec 2026, covering 15 Jan 2027 to 14 Jan 2028 and expensed evenly over January&ndash;December 2027, plus the 2027 portions of three annual subscriptions deferred from 2026 under ITA 18(9): Malwarebytes $44.18 ($125.99 &times; 128/365; term 9 May 2026 &ndash; 8 May 2027), Nitro PDF Standard $66.00 ($177.13 &times; 136/365; term 17 May 2026 &ndash; 16 May 2027) and Quo (OpenPhone) $600.55 ($791.34 &times; 277/365; term 5 Oct 2026 &ndash; 4 Oct 2027). The deferred amounts reduce 2026 software expense and are expensed in 2027 in the months they relate to. It is not deductible in 2026 taxable income.</p>
 <p class="note"><strong>Where to pay.</strong> Federal tax (T2), 9%: pay CRA for business number 792608572 RC0001, through National Bank business online banking &gt; Government remittances ("Corporation remittance – Payment on filing or amount owed", and "Interim Payments" for instalments), once NBC activates the forms (activation is requested by email to info.sibn@bnc.ca). Alberta tax (AT1), 2%: pay Alberta Tax and Revenue Administration (TRA) through TRACS (Account actions &gt; Pay now via e-Transfer), by Interac e-Transfer, using Alberta corporate account number 2028029755. There is no TRA fee; limit $2,500 per e-Transfer. Not through National Bank, because NBC's Alberta remittances go through Dye and Durham (CanAct), which charges subscription fees. Due dates: the 2026 balance for both federal and Alberta tax is due 31 March 2027; the T2 and AT1 returns themselves are due 30 June 2027. From 30 January 2027, TRACS account owners need a verified Alberta.ca account.</p>
-<h3 class="nh">Note 9 &mdash; Cash and Cash Equivalents ($4,243.00)</h3>
+
+<h3 class="nh">Note 9 &mdash; Share Capital ($100.00)</h3>
+<p class="note">100 Class A voting shares issued at $1.00 per share (confirmed by Kerry, 1 Jan 2027). The initial $100.00 deposit was made on 24 April 2026.</p>
+
+<h3 class="nh">Note 10 &mdash; Non-Cash Transactions and Year-End True-Ups</h3>
 <div class="scroll sticky-first">
 <table>
-<tr class="table-head"><th>Account</th><th class="r">Amount</th></tr>
-<tr><td>Cash &ndash; National Bank (account 00-733-24; includes 31 Dec 2026 client payment)</td><td class="r">2,332.90</td></tr>
-<tr><td>Cash &ndash; Wealthsimple</td><td class="r">1,910.10</td></tr>
-<tr class="hi"><td>Total cash and cash equivalents</td><td class="r">4,243.00</td></tr>
+<tr class="table-head"><th>Item</th><th class="r">Amount</th></tr>
+<tr><td>Book depreciation (31 Dec 2026 adjusting entry)</td><td class="r">694.33</td></tr>
+<tr><td>Current income tax accrued (31 Dec 2026 adjusting entries: federal $1,025.37 + Alberta $227.86)</td><td class="r">1,253.23</td></tr>
+<tr><td>Shareholder charge-back applied against the $9,000.00 advance (19 Dec 2026)</td><td class="r">6,366.11</td></tr>
+<tr><td>Shareholder charge-back KB-2026-002 applied against the advance (31 Dec 2026)</td><td class="r">1,650.51</td></tr>
+<tr><td>EE-2026-0006 reclassified from accounts receivable to the shareholder account (offset)</td><td class="r">438.05</td></tr>
+<tr><td>Accrued accounts receivable (invoices EE-2026-0002 to 0005 dated 31 Dec 2026)</td><td class="r">4,844.15</td></tr>
+<tr><td>Home office occupancy owed to shareholder (final, incl. $709.74 interim)</td><td class="r">1,164.48</td></tr>
 </table>
 </div>
-<p class="note">National Bank at 31 Dec 2026 = $2,332.90 (online balance $2,312.90 + $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026, pending; Interac e-Transfer 767622332). The online balance of $2,312.90 consisted of $1,219.90 per the statement ending 31 October 2026, less the 25 November 2026 transfer of $500.00 to Wealthsimple and the November 2026 bank fee of $7.00 (date estimated from the month-end pattern), plus the $1,600.00 collected on 31 December 2026 for EE-2026-0007 from A.M. Caldwell Professional Corporation (Interac e-Transfer 767615479). Wealthsimple agrees to $1,910.10 per the Wealthsimple activity CSV: the $500.00 transfer from National Bank on 25 November 2026, $0.10 interest recorded on 1 December 2026 (the November 2026 Wealthsimple statement, which confirms the $500.00 transfer posted on 25 November 2026, closes at $500.00 on 30 November 2026) and $1,410.00 received on 28 December 2026 from Kerry Brookes by Interac e-Transfer (ref CAfnGRSr, sent from Simplii Financial) as a repayment of the amount due from the shareholder (Note 5). The December 2026 National Bank fee had not posted and is not recorded. Total cash agrees to ending cash on the Statement of Cash Flows.</p>
+<p class="note">Book depreciation and the 2026 current income tax accrual are non-cash. The $9,000.00 shareholder advance paid from National Bank on 26 Oct 2026 was used by Kerry Brookes, acting for the company, to pay company expenses, prepaid subscriptions and equipment on the company&rsquo;s behalf. The charge-backs of $6,366.11 (19 Dec 2026) and $1,650.51 (KB-2026-002, 31 Dec 2026), and the EE-2026-0006 offset of $438.05, were applied against the advance. On the Statement of Cash Flows the advance is presented by what it was used for: operating expenses of $4,061.37 and prepaid expenses of $841.97 paid through the shareholder advance are operating cash flows, equipment of $3,267.28 is an investing cash flow, and customer amounts collected through the shareholder (EE-2026-0006 $438.05 and the $154.00 QuantumPlace reimbursement) are operating receipts. The refunds by Kerry of $1,410.00 (28 Dec 2026) and $20.00 (31 Dec 2026) are the only shareholder cash items in financing, and the $8.57 overpayment credit due to shareholder is presented as a financing inflow. The home office occupancy charge was trued up to $1,164.48 at 31 December 2026 and settled by KB-2026-002. Ending cash of $4,243.00 agrees to the combined National Bank balance ($2,332.90, including the pending $20.00 deposit from Kerry Brookes accepted late on 31 Dec 2026) and Wealthsimple balance ($1,910.10) on the Balance Sheet (check = $0.00).</p>
+<p class="note"><strong>Prepaid expenses.</strong> Prepaid expenses total $841.97: the $131.24 Norton 360 Deluxe annual subscription, purchased 11 Dec 2026, covering 15 Jan 2027 to 14 Jan 2028 and expensed evenly over January&ndash;December 2027, plus the 2027 portions of three annual subscriptions deferred from 2026 under ITA 18(9): Malwarebytes $44.18 ($125.99 &times; 128/365; term 9 May 2026 &ndash; 8 May 2027), Nitro PDF Standard $66.00 ($177.13 &times; 136/365; term 17 May 2026 &ndash; 16 May 2027) and Quo (OpenPhone) $600.55 ($791.34 &times; 277/365; term 5 Oct 2026 &ndash; 4 Oct 2027). The deferred amounts reduce 2026 software expense and are expensed in 2027 in the months they relate to. Paid through the shareholder advance and included in operating cash outflows on the Statement of Cash Flows.</p>
 
-<h3 class="nh" id="note10">Note 10 &mdash; 2027 Budget (budgeted financial statement, unaudited)</h3>
+<h3 class="nh" id="note11">Note 11 &mdash; 2027 Budget (budgeted financial statement, unaudited)</h3>
 <p class="note">This note presents Enascor Enterprise Ltd.&rsquo;s budget for the year ending 31 December 2027 as a supplementary budgeted financial statement, based on the 2027 Budget sheet of the corporate workbook. Comparative amounts are 2026 actual figures. The budget is separate from the 2026 statements and does not change the amounts recorded for 2026.</p>
 <p class="note"><strong>Prepaid expenses.</strong> Prepaid expenses total $841.97: the $131.24 Norton 360 Deluxe annual subscription, purchased 11 Dec 2026, covering 15 Jan 2027 to 14 Jan 2028 and expensed evenly over January&ndash;December 2027, plus the 2027 portions of three annual subscriptions deferred from 2026 under ITA 18(9): Malwarebytes $44.18 ($125.99 &times; 128/365; term 9 May 2026 &ndash; 8 May 2027), Nitro PDF Standard $66.00 ($177.13 &times; 136/365; term 17 May 2026 &ndash; 16 May 2027) and Quo (OpenPhone) $600.55 ($791.34 &times; 277/365; term 5 Oct 2026 &ndash; 4 Oct 2027). The deferred amounts reduce 2026 software expense and are expensed in 2027 in the months they relate to. No additional 2027 cash payment is budgeted for it.</p>
 <h4 class="n10-h">Budgeted Income Statement &ndash; year ending 31 December 2027</h4>
@@ -443,19 +497,6 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <li><strong>GST:</strong> registration and charging GST are expected from 1 May 2027. Budgeted revenue and cash are shown before GST.</li>
 </ul>
 <p class="note">This is management&rsquo;s unaudited estimate for internal planning. It is not a forecast engagement and has not been audited or reviewed; actual results may differ.</p>
-<h3 class="nh" id="note11">Note 11 &mdash; Prepaid Expenses ($841.97)</h3>
-<div class="scroll sticky-first">
-<table>
-<tr class="table-head"><th>Item</th><th>Term</th><th class="r">Amount</th></tr>
-<tr><td class="sec" colspan="3"><span class="sticky-label">Prepaid expenses at 31 December 2026</span></td></tr>
-<tr><td class="stmt-l3 stmt-item">Norton 360 Deluxe</td><td>15 Jan 2027&ndash;14 Jan 2028</td><td class="r">131.24</td></tr>
-<tr><td class="stmt-l3 stmt-item">Malwarebytes &ndash; 2027 portion</td><td>9 May 2026&ndash;8 May 2027</td><td class="r">44.18</td></tr>
-<tr><td class="stmt-l3 stmt-item">Nitro PDF Standard &ndash; 2027 portion</td><td>17 May 2026&ndash;16 May 2027</td><td class="r">66.00</td></tr>
-<tr><td class="stmt-l3 stmt-item">Quo (OpenPhone) &ndash; 2027 portion</td><td>5 Oct 2026&ndash;4 Oct 2027</td><td class="r">600.55</td></tr>
-<tr class="hi"><td colspan="2"><span class="sticky-label">Total prepaid expenses</span></td><td class="r">841.97</td></tr>
-</table>
-</div>
-<p class="note">Annual subscriptions are deferred by days under ITA 18(9) and expensed in 2027.</p>
 
 </div>
 
@@ -764,7 +805,7 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <tr><td>Memo: 2027 billings not yet collected (accounts receivable)</td><td class="r">4,060.00</td><td class="r">3,100.00</td><td class="r">6,780.00</td><td class="r">4,060.00</td><td class="r">5,540.00</td><td class="r">4,800.00</td><td class="r">2,880.00</td><td class="r">4,320.00</td><td class="r">4,320.00</td><td class="r">3,840.00</td><td class="r">4,320.00</td><td class="r">4,312.20</td><td class="r">4,312.20</td></tr>
 </table>
 </div>
-<p class="note">Check: 2027 billings collected plus billings uncollected at 31 Dec 2027 equals 2027 revenue (difference $0.00). Operating costs are assumed paid from company cash in the month incurred; in 2026 most costs were paid personally by the shareholder and settled by charge-back. At 31 Dec 2027, $4,312.20 of 2027 billings (December billings) is still receivable.</p>
+<p class="note">Check: 2027 billings collected plus billings uncollected at 31 Dec 2027 equals 2027 revenue (difference $0.00). Operating costs are assumed paid from company cash in the month incurred; in 2026 most costs were paid by the shareholder from the $9,000.00 advance and are presented on the 2026 Statement of Cash Flows by what they were used for. At 31 Dec 2027, $4,312.20 of 2027 billings (December billings) is still receivable.</p>
 <p class="note"><strong>Where to pay.</strong> Federal T2 tax goes to CRA through National Bank business online banking (Government remittances, after NBC activation); Alberta AT1 tax goes to Alberta TRA through TRACS by Interac e-Transfer. The 2026 balances are due 31 March 2027. Full payment details are under Estimated 2027 income tax above.</p>
 </div>
 <style>
