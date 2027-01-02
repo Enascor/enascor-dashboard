@@ -108,6 +108,27 @@ footer.site p span{color:var(--gold);padding:0 3px}
 }
 </style>
 <style id="additional-tabs">#travel .stmt-subhead td,#newclients .stmt-subhead td{font-weight:700;color:var(--navy);padding-top:10px;padding-bottom:6px;background:#f8fafc}#travel .sticky-first .stmt-subhead .sticky-label,#newclients .sticky-first .stmt-subhead .sticky-label{background:#f8fafc;font-weight:700}@media(max-width:900px){#travel .cards,#newclients .cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}</style>
+<style id="newclients-style">
+#newclients .nc-pipeline td:nth-child(2){min-width:135px}
+#newclients .nc-pipeline td:nth-child(3),#newclients .nc-channels td:nth-child(2){white-space:nowrap}
+#newclients .nc-pipeline td:nth-child(5){min-width:160px}
+
+#newclients h2+.note{margin-top:0;margin-bottom:16px}
+#newclients .cards.nc-cards{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+#newclients a{color:var(--teal2);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+#newclients .sticky-first table td.nc-l1{padding-left:24px}
+#newclients td{overflow-wrap:break-word}
+#newclients .nc-pipeline{min-width:1320px;font-size:.81rem}
+#newclients .nc-pipeline th{white-space:normal;letter-spacing:.3px}
+#newclients .nc-pipeline td:first-child{min-width:175px}
+#newclients .nc-pipeline td:nth-child(4){min-width:270px}
+#newclients .nc-pipeline td:nth-child(5),#newclients .nc-pipeline td:nth-child(6){min-width:180px}
+#newclients .nc-pipeline td:nth-child(7){min-width:125px}
+#newclients .nc-pipeline td:last-child{white-space:nowrap;overflow-wrap:normal}
+#newclients .nc-channels td:first-child{min-width:180px}
+@media(max-width:900px){#newclients .cards.nc-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:560px){#newclients .sticky-first table td.nc-l1{padding-left:14px}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="inner">
@@ -141,6 +162,7 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <button type="button" class="tab" data-tab="tax" onclick="show('tax', this)">Tax</button>
 <button type="button" class="tab" data-tab="home" onclick="show('home', this)">Home Office</button>
 <button type="button" class="tab" data-tab="travel" onclick="show('travel', this)">Travel</button>
+<button type="button" class="tab" data-tab="newclients" onclick="show('newclients', this)">New Clients</button>
 <button type="button" class="tab" data-tab="assets" onclick="show('assets', this)">Assets</button>
 <button type="button" class="tab" data-tab="ar" onclick="show('ar', this)">AR Aging</button>
 <button type="button" class="tab" data-tab="budget" onclick="show('budget', this)">Budget</button>
@@ -702,6 +724,77 @@ footer.site p span{color:var(--gold);padding:0 3px}
 <p class="note">The source mileage log notes that regular drives from home to A.M. Caldwell may count as personal commuting; confirm the tax treatment with a tax accountant before any reimbursement by Enascor.</p>
 <p class="note">The round trip of 89 km is an estimate until odometer readings are available. Fuel-only estimates use 8.5 L/100 km and $1.35/L (assumptions) and are shown for comparison only; do not add them to the CRA-rate value. Optional Saturdays are from the draft A.M. Caldwell 2027 tax-season calendar and depend on the client selecting those days.</p>
 </div>
+
+<div id="newclients" class="panel"><h2>New Clients</h2>
+<p class="note">Kerry's 2027 retainer client search, researched 1 January 2027. Source: <a href="https://docs.google.com/spreadsheets/d/1jdgo_W8gmlfYWEEBA678_MSFSTFjYpeo/edit" target="_blank" rel="noopener noreferrer">Retainer Prospects 2027</a> (tabs "Jan 2027 Refresh" and "Outreach Drafts"). Research and planning only; nobody has been contacted.</p>
+<div class="cards nc-cards"><div class="card"><div class="l">Target</div><div class="v">3 retainers</div></div><div class="card"><div class="l">Monthly fee per retainer</div><div class="v">$500 + GST</div></div><div class="card"><div class="l">2027 budgeted revenue</div><div class="v">$10,500</div></div><div class="card"><div class="l">Target start</div><div class="v">June 2027</div></div></div>
+<h3 class="nh">1. Capacity plan</h3><div class="scroll sticky-first"><table class="">
+<tr class="table-head"><th>Item</th><th>Plan</th><th>Notes</th></tr>
+<tr class="stmt-subhead"><td colspan="3"><span class="sticky-label">Revenue target</span></td></tr>
+<tr><td class="nc-l1">New retainers</td><td>3 at $500/month plus GST</td><td>Low-contact clients; monthly or quarterly work with little day-to-day interaction.</td></tr>
+<tr><td class="nc-l1">Period</td><td>June to December 2027</td><td>Seven months.</td></tr>
+<tr class="hi"><td>Budgeted 2027 revenue</td><td>$10,500 plus GST</td><td>3 retainers × $500 × 7 months; included in the 2027 Budget.</td></tr>
+<tr class="stmt-subhead"><td colspan="3"><span class="sticky-label">Available time</span></td></tr>
+<tr><td class="nc-l1">January–May 2027</td><td>Little room</td><td>A.M. Caldwell tax season and May year-end deliveries take priority.</td></tr>
+<tr><td class="nc-l1">After tax season</td><td>About 10–12 hrs/week</td><td>Evenings and weekends.</td></tr>
+<tr><td class="nc-l1">Time per retainer</td><td>About 4–5 hrs/month</td><td>Three retainers use about 12–15 hrs/month, within the available time.</td></tr>
+</table></div>
+<h3 class="nh">2. Prospect pipeline – ranked by fit</h3><div class="scroll sticky-first"><table class="nc-pipeline">
+<tr class="table-head"><th>Name</th><th>Type</th><th>Link</th><th>Fit notes</th><th>Likely fee (plus GST)</th><th>Next step</th><th>Deadline</th><th>Status</th></tr>
+<tr class="stmt-subhead"><td colspan="8"><span class="sticky-label">Existing year-end clients – first choice</span></td></tr>
+<tr><td class="nc-l1">1. Wareham Enterprises Ltd.</td><td>Existing year-end client</td><td>—</td><td>Best fit: already trusts Enascor with its year-end, so monthly or quarterly reconciliations, GST workpapers and tidy books are a natural add-on. Documents by shared folder; one evening check-in a month. Actual bookkeeping volume unknown.</td><td>$500/month, or quarterly at a lower fee</td><td>Review Draft 1; offer after the May year-end delivery.</td><td>May 2027 – after year-end delivery; start June</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">2. JVK</td><td>Existing year-end client</td><td>—</td><td>Same as Wareham: existing year-end client, low-contact monthly or quarterly bookkeeping fits evenings and weekends. Volume and current bookkeeping arrangement unknown.</td><td>$500/month, or quarterly</td><td>Review Draft 1; offer after the May year-end delivery.</td><td>May 2027 – after year-end delivery; start June</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">3. CMO</td><td>Existing year-end client</td><td>—</td><td>Same as Wareham and JVK. If all three said yes, that fills the three budgeted $500 retainers.</td><td>$500/month, or quarterly</td><td>Review Draft 1; offer after the May year-end delivery.</td><td>May 2027 – after year-end delivery; start June</td><td>Not contacted</td></tr>
+<tr class="stmt-subhead"><td colspan="8"><span class="sticky-label">Prospects – ranked by fit</span></td></tr>
+<tr><td class="nc-l1">4. CPA and accounting firm overflow (May-December)</td><td>Referral / subcontract channel</td><td>—</td><td>Good fit for evenings and weekends: firms hand over files in batches, and May-December is quieter for them after tax season. Paid per file or hour rather than a client retainer. Watch for conflicts with A.M. Caldwell and Aspen Creek, and agree confidentiality and who owns the client relationship.</td><td>Per file or hourly; could add up to $500-$1,000/month</td><td>Use Kerry&#x27;s network; check outside-work terms with A.M. Caldwell and Aspen Creek first. Review Draft 2.</td><td>None</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">5. Greater Victoria Chamber of Commerce</td><td>Contract posting (non-profit / member association)</td><td><a href="https://www.drjobpro.com/canada/jobs/independent-bookkeeper-contractor-victoria-greater-victoria-chamber-of-commerce-MY5RNV901EZC1YG" target="_blank" rel="noopener noreferrer">View posting</a></td><td>Still open. Strong low-contact design: the Chamber keeps day-to-day administration, budgeting and reporting, and payroll is with a separate provider. Weaknesses: occasional Victoria visits from Calgary, &#x27;occasional requests throughout the month&#x27;, and the deadline falls before a June start.</td><td>Posted $45-$65/hr; contractors propose an hourly rate or monthly retainer. Could reach $500-$1,000; possibly more, as the Chamber says it is talking to two other local organizations wanting similar services.</td><td>Kerry decides before 26 March 2027 whether to apply and whether remote-only work is acceptable.</td><td>26 Mar 2027 – applications close</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">6. PD Avengers (Global Alliance to End Parkinson&#x27;s Disease)</td><td>Contract posting (remote non-profit)</td><td><a href="https://www.pdavengers.com/bookkeeper" target="_blank" rel="noopener noreferrer">View posting</a></td><td>Still up, undated. Low contact: monthly reconciliations and a monthly package for the President and Board Treasurer. Remote within Canada. Likely below $500/month unless setup and year-end work are included.</td><td>$40-$50/hr, about $200-$500/month; $500 at the top end only</td><td>Kerry decides whether a smaller retainer is worth it; confirm it is still open.</td><td>None shown</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">7. GrizzlyTrek Group Ltd.</td><td>Contract posting (operating company)</td><td><a href="https://www.jobtarget.com/jobs/jt-shk8hjl9gb/contract-bookkeeper-finance-and-accounting-calgary-alberta" target="_blank" rel="noopener noreferrer">View posting</a></td><td>Still up (posted 8 December 2026). Remote, contract, flexible hours around month-end close. But it says &#x27;You will run the day-to-day accounting cycle&#x27; and includes payment runs and collections follow-up, so contact is medium to high unless they accept a month-end-only scope.</td><td>Posted $50-$60/hr; could reach $1,000 if the scope were limited to month-end</td><td>Pursue only if they accept month-end work only.</td><td>None shown</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">8. Self-managed condo corporations (channel; e.g. small Calgary corporations without a manager)</td><td>Local organization type</td><td><a href="https://sites.google.com/view/candominutes/home" target="_blank" rel="noopener noreferrer">Pricing reference</a></td><td>Monthly batch work by nature (bank reconciliations, monthly statements to the board). Board contact is usually by email. No named self-managed corporation with a public need was found; Can-Do is a competitor that shows the market exists.</td><td>Published price for self-directed condo bookkeeping: about $300-$542/month depending on units (Can-Do Minutes &amp; Books), so $500 is the top end</td><td>Consider only for larger self-managed corporations; ask managers or boards only if Kerry chooses.</td><td>None</td><td>Not contacted</td></tr>
+<tr class="stmt-subhead"><td colspan="8"><span class="sticky-label">Community associations</span></td></tr>
+<tr><td class="nc-l1">9. Woodcreek Community Association</td><td>Community association (Calgary)</td><td><a href="https://www.woodcreekcommunity.ca/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>New named example. Hall-operating association; books are usually monthly and boards are volunteers. No posting or evidence of need. Community associations with staff or payroll may expect daytime contact.</td><td>$500 possible at the top of a small budget</td><td>Low priority; fit only.</td><td>None</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">10. Millican Ogden Community Association</td><td>Community association (Calgary)</td><td><a href="https://www.millicanogden.com/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>December Maybe. Its 30 November 2026 part-time bookkeeper posting is closed, and it mentioned day-to-day accounting and payroll support.</td><td>$500</td><td>Low priority.</td><td>None (posting closed)</td><td>Not contacted</td></tr>
+<tr class="stmt-subhead"><td colspan="8"><span class="sticky-label">Other lower-priority prospects</span></td></tr>
+<tr><td class="nc-l1">11. Pumphouse Theatre (Pumphouse Theatres Society)</td><td>Small non-profit (Calgary)</td><td><a href="https://pumphousetheatre.ca/contact-us/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>December Maybe. Larger non-profit with programs and rentals; no current posting. The old /contact/ link now redirects to /contact-us/.</td><td>$500 to $1,000</td><td>Low priority.</td><td>None</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">12. Small trades: Quigley Electric Ltd. (Okotoks); Foothills Plumbing &amp; Heating (High River)</td><td>Small trades</td><td><a href="http://quigleyelectric.com/contact-us/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>December Maybe. Owner-managed trades can suit monthly batch bookkeeping from documents in a shared folder, but published prices for low-volume trades are often $250-$600/month. No evidence of need.</td><td>$500; $1,000 unlikely for low volume</td><td>Low priority.</td><td>None</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">13. Societies and small non-profits: Okotoks Agricultural Society; Airdrie &amp; District Agricultural Society; High River Performing Arts Foundation</td><td>Small non-profit / society</td><td><a href="https://okotoksag.com/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>December fit-only entries, pages still live. Volunteer-run, monthly books, but small budgets.</td><td>$500; $1,000 unlikely</td><td>Low priority.</td><td>None</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">14. Community associations: GlenEagles Community Association; Heartland Community Association (Cochrane)</td><td>Community association</td><td><a href="https://geca.ca/contact/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>December fit-only entries, pages still live. No evidence of need.</td><td>$500 unlikely to possible</td><td>Low priority.</td><td>None</td><td>Not contacted</td></tr>
+<tr class="stmt-subhead"><td colspan="8"><span class="sticky-label">Other client types and channels</span></td></tr>
+<tr><td class="nc-l1">15. Holding companies and professional corporations (client type)</td><td>Local organization type</td><td>—</td><td>Low transaction volume and monthly or quarterly work suit evenings. No named company with a public need found.</td><td>$500; $1,000 possible with several entities or properties</td><td>Ask existing clients for referrals if Kerry chooses.</td><td>None</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">16. Referral channels: QuickBooks ProAdvisor and Xero advisor directories; Federation of Calgary Communities; chambers</td><td>Referral channel</td><td><a href="https://central.xero.com/0/guide/a5BUv0000000kdxMAA/grow-your-client-list-with-the-xero-advisor-directory" target="_blank" rel="noopener noreferrer">Open link</a></td><td>Passive inbound leads; evening-friendly because enquiries come by email. Not a named prospect.</td><td>-</td><td>Kerry decides which listings to set up.</td><td>None</td><td>Not contacted</td></tr>
+</table></div>
+<p class="note">Fees are before GST. If Wareham, JVK and CMO all accept, they fill the three budgeted retainers.</p>
+<h3 class="nh">3. Channels and costs</h3><div class="scroll sticky-first"><table class="nc-channels">
+<tr class="table-head"><th>Channel</th><th>Link</th><th>Cost</th><th>Notes</th><th>Next step</th></tr>
+<tr class="stmt-subhead"><td colspan="5"><span class="sticky-label">Free channels</span></td></tr>
+<tr><td class="nc-l1">Existing clients Wareham, JVK, CMO (and their referrals)</td><td>—</td><td>Free</td><td>Warmest route; three $500 retainers would meet the budget.</td><td>Kerry decides on Draft 1.</td></tr>
+<tr><td class="nc-l1">CPA / accounting firm overflow</td><td>—</td><td>Free</td><td>No Calgary or Alberta firm was found publicly advertising subcontract bookkeeping; approach is through Kerry&#x27;s network.</td><td>Kerry decides on Draft 2.</td></tr>
+<tr><td class="nc-l1">QuickBooks ProAdvisor directory (Find-a-ProAdvisor)</td><td><a href="https://quickbooks.intuit.com/learn-support/en-ca/help-article/accountant-certification/see-proadvisor-profile-find-proadvisor-website/L5A1HONec_CA_en_CA" target="_blank" rel="noopener noreferrer">Open link</a></td><td>Free</td><td>Requires a current QuickBooks Online certification; certification is reported as free. Inbound leads from businesses looking for a bookkeeper; profile needs a physical address. Page opened 1 Jan 2027.</td><td>Kerry decides whether to certify/publish.</td></tr>
+<tr><td class="nc-l1">Xero advisor directory</td><td><a href="https://central.xero.com/0/guide/a5BUv0000000kdxMAA/grow-your-client-list-with-the-xero-advisor-directory" target="_blank" rel="noopener noreferrer">Open link</a></td><td>Free</td><td>Free listing once at bronze level or higher in the Xero partner program. Only useful if Enascor uses or wants to use Xero.</td><td>Optional.</td></tr>
+<tr><td class="nc-l1">Federation of Calgary Communities</td><td><a href="https://calgarycommunities.com/our-members/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>No paid listing</td><td>Lists Calgary community associations with public contacts; runs an audit program for 140+ non-profits, so associations there need clean books. Possible referral source.</td><td>Kerry decides whether to approach.</td></tr>
+<tr><td class="nc-l1">Job boards watched: Job Bank, CharityVillage, CPB Canada careers, CPA Alberta career centre</td><td><a href="https://www.charityvillage.com/jobs/finance/alberta" target="_blank" rel="noopener noreferrer">Open link</a></td><td>$0</td><td>On 1 Jan 2027 none showed a low-contact contract bookkeeping role in Alberta (details below).</td><td>Recheck monthly.</td></tr>
+<tr class="stmt-subhead"><td colspan="5"><span class="sticky-label">Paid and other channels</span></td></tr>
+<tr><td class="nc-l1">Okotoks &amp; District Chamber of Commerce</td><td><a href="https://okotokschamber.ca/Membership+Fees/CustomCtg?pA=E29E1F143987371C61ED03257A9B1AC8" target="_blank" rel="noopener noreferrer">Open link</a></td><td>$175/year (sole proprietor or 1 employee)</td><td>Cheaper local chamber; same daytime-event caveat.</td><td>Optional.</td></tr>
+<tr><td class="nc-l1">Calgary Chamber of Commerce</td><td><a href="https://calgarychamber.com/membership-overview/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>$600/year (Individual); $800/year (Build, 1–49 employees)</td><td>Many events are daytime; evening events would suit better. Costs money before any return.</td><td>Low priority because of cost and daytime events.</td></tr>
+<tr><td class="nc-l1">Airdrie Regional Chamber of Commerce</td><td><a href="https://airdriechamber.ab.ca/membership/" target="_blank" rel="noopener noreferrer">Open link</a></td><td>Fees not shown on the page opened</td><td>Same caveat.</td><td>Optional.</td></tr>
+<tr><td class="nc-l1">BNI chapters (Calgary)</td><td><a href="https://bnialberta.ca/en-CA/Membership" target="_blank" rel="noopener noreferrer">Open link</a></td><td>About CAD $800–$1,000/year plus application and meal costs (third-party estimate)</td><td>Chapters usually meet weekly, often in the morning, which clashes with Kerry&#x27;s weekday day jobs; weekly attendance is expected. Poor fit for evenings-only.</td><td>Not recommended unless an evening chapter exists.</td></tr>
+</table></div>
+<h3 class="nh">4. Key dates</h3><div class="scroll sticky-first"><table class="">
+<tr class="table-head"><th>Date</th><th>Milestone</th><th>Action</th></tr>
+<tr class="stmt-subhead"><td colspan="3"><span class="sticky-label">2027 timeline</span></td></tr>
+<tr><td class="nc-l1">26 Mar 2027</td><td>Greater Victoria Chamber applications close</td><td>Decide before this date whether to apply and whether remote-only work is needed.</td></tr>
+<tr><td class="nc-l1">1 May 2027</td><td>Planned GST registration</td><td>Confirm registration before sending proposals; quote fees plus GST.</td></tr>
+<tr><td class="nc-l1">May 2027</td><td>Year-end deliveries</td><td>Offer retainers to Wareham, JVK and CMO after delivering their year-end files.</td></tr>
+<tr><td class="nc-l1">May–Dec 2027</td><td>CPA-firm overflow period</td><td>Check outside-work terms first, then approach firms through Kerry&#x27;s network.</td></tr>
+<tr><td class="nc-l1">June 2027</td><td>Target start</td><td>Begin three new retainers at $500/month plus GST.</td></tr>
+</table></div>
+<h3 class="nh">Outreach drafts</h3><div class="scroll sticky-first"><table class="">
+<tr class="table-head"><th>Draft</th><th>Audience</th><th>Subject</th><th>Before sending</th><th>Status</th></tr>
+<tr class="stmt-subhead"><td colspan="5"><span class="sticky-label">Drafts for Kerry to review – available in the Drive sheet</span></td></tr>
+<tr><td class="nc-l1">Draft 1</td><td>Existing year-end clients (Wareham, JVK, CMO)</td><td>Keeping [Company]&#x27;s books up to date each month - starting June 2027</td><td>Quarterly fee left blank for Kerry to set. Confirm GST registration before sending. Check enascor.ca (it returned 404 on 1 Jan 2027). Send only after the year-end file is delivered, if Kerry chooses.</td><td>Not contacted</td></tr>
+<tr><td class="nc-l1">Draft 2</td><td>CPA and accounting firm overflow (May–December)</td><td>Contract bookkeeping support for your files, May to December</td><td>Check outside-work terms with A.M. Caldwell and Aspen Creek before approaching any firm. Agree confidentiality and that the firm keeps the client relationship.</td><td>Not contacted</td></tr>
+</table></div>
+<p class="note"><a href="https://docs.google.com/spreadsheets/d/1jdgo_W8gmlfYWEEBA678_MSFSTFjYpeo/edit" target="_blank" rel="noopener noreferrer">Open Retainer Prospects 2027 in Google Drive</a></p></div>
 
 <div id="assets" class="panel">
 <h2>Capital Assets</h2>
